@@ -1,26 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "/Users/minimax/mmo/skills/skills/minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/MiniMaxAIDocx.Core.csproj": {}
+    "C:\\Users\\vnspo\\Downloads\\skills\\skills\\minimax-docx\\scripts\\dotnet\\MiniMaxAIDocx.Core\\MiniMaxAIDocx.Core.csproj": {}
   },
   "projects": {
-    "/Users/minimax/mmo/skills/skills/minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/MiniMaxAIDocx.Core.csproj": {
+    "C:\\Users\\vnspo\\Downloads\\skills\\skills\\minimax-docx\\scripts\\dotnet\\MiniMaxAIDocx.Core\\MiniMaxAIDocx.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/minimax/mmo/skills/skills/minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/MiniMaxAIDocx.Core.csproj",
+        "projectUniqueName": "C:\\Users\\vnspo\\Downloads\\skills\\skills\\minimax-docx\\scripts\\dotnet\\MiniMaxAIDocx.Core\\MiniMaxAIDocx.Core.csproj",
         "projectName": "MiniMaxAIDocx.Core",
-        "projectPath": "/Users/minimax/mmo/skills/skills/minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/MiniMaxAIDocx.Core.csproj",
-        "packagesPath": "/Users/minimax/.nuget/packages/",
-        "outputPath": "/Users/minimax/mmo/skills/skills/minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/obj/",
+        "projectPath": "C:\\Users\\vnspo\\Downloads\\skills\\skills\\minimax-docx\\scripts\\dotnet\\MiniMaxAIDocx.Core\\MiniMaxAIDocx.Core.csproj",
+        "packagesPath": "C:\\Users\\vnspo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\vnspo\\Downloads\\skills\\skills\\minimax-docx\\scripts\\dotnet\\MiniMaxAIDocx.Core\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/minimax/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\vnspo\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "/opt/homebrew/Cellar/dotnet/10.0.102/libexec/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -68,11 +67,15 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[8.0.23, 8.0.23]"
+              "version": "[8.0.22, 8.0.22]"
             },
             {
               "name": "Microsoft.NETCore.App.Ref",
-              "version": "[8.0.23, 8.0.23]"
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
             }
           ],
           "frameworkReferences": {
@@ -80,7 +83,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/10.0.102/libexec/sdk/10.0.102/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

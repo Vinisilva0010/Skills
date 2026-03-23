@@ -13,11 +13,11 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniMaxAIDocx.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3ce8892f0b979e6cb59331f8fb7ae47bb64cb4f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8962ff053a26a21ae2e8256b44a5653704aa6f1c")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniMaxAIDocx.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniMaxAIDocx.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
 [assembly: System.Resources.NeutralResourcesLanguageAttribute("en")]
 
-// 由 MSBuild WriteCodeFragment 类生成。
+// Gerado pela classe WriteCodeFragment do MSBuild.
 
